@@ -19,9 +19,7 @@ Enabled post-order communication by:
 
 ---
 
-You also connected a **Bring Your Own LLM** through OpenRouter as a **Custom AI Engine**.
-
-You then used that same OpenRouter token in **Visual Studio Code**, connected the **Webex Contact Center MCP** server, and asked in plain language for the voice flow configuration related to your number.
+You also connected a **Bring Your Own LLM** through OpenRouter as a **Custom AI Engine**, and changed the AI Agent language and voice for the voice channel.
 
 This setup showcases a complete AI agent workflow — from recommendation to transaction and customer notification — using **Webex Contact Center’s Autonomous AI Agent** capabilities.
 

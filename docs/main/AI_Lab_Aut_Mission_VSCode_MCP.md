@@ -3,14 +3,14 @@
 icon: material/medal
 ---
 
-# Mission 9: Ask Control Hub about your voice flow from Visual Studio Code
+# Mission 1: Ask Control Hub about your voice flow from Visual Studio Code
 
 **<details><summary>What you will connect <span style="color: orange;"></span></summary>**
 
 Visual Studio Code needs two connections:
 
 1. **Webex Contact Center MCP** is the tool connection. A Webex token, generated for that server, lets Visual Studio Code read your entry point, dial number, and voice flow.
-2. **OpenRouter** is the language model. You will paste the same OpenRouter API key you used in Mission 8. **GPT6-Luna** reads your question, calls the Contact Center tools, and writes the answer.
+2. **OpenRouter** is the language model. You will paste the OpenRouter API key from your credentials file, the same key used for Autonomous AI Mission 8. **GPT6-Luna** reads your question, calls the Contact Center tools, and writes the answer.
 
 The OpenRouter key does not log in to Webex. The Webex token does not call the model.
 
@@ -18,7 +18,7 @@ The OpenRouter key does not log in to Webex. The Webex token does not call the m
 
 ## Feature Description
 
-Visual Studio Code is already installed. Complete Mission 8 first so your credentials file contains the OpenRouter API key.
+Visual Studio Code is already installed. Your credentials file already contains the OpenRouter API key.
 
 This mission follows the same Visual Studio Code connection that is used in [LAB-31123, Lab 1](https://webexcc-sa.github.io/LAB-31123/lab1_webex-mcp-in-ide/){:target="_blank"}. That lab uses an OpenAI key. This mission uses your **OpenRouter** key instead.
 
@@ -64,7 +64,7 @@ Allowing the app is not enough. Until the read tools are enabled, Visual Studio 
 
 Your task is to create a Webex token for the Contact Center MCP server and add that server in `.vscode/mcp.json`.
 
-1. In Visual Studio Code, select **File > Open Folder**. Create a folder named **Mission9** on the Desktop and open it.
+1. In Visual Studio Code, select **File > Open Folder**. Create a folder named **AIAdmin** on the Desktop and open it.
 
 2. Sign in to [developer.webex.com](https://developer.webex.com/){:target="_blank"} with your admin credentials.
 
@@ -76,7 +76,7 @@ Your task is to create a Webex token for the Contact Center MCP server and add t
 
 6. Copy the token when it is shown. You cannot open it again later. Generate it during this mission. Keep it out of chat and screenshots.
 
-7. In the Mission9 folder, create `.vscode/mcp.json`. Paste the block below. Replace the server URL and the token, then save the file.
+7. In the AIAdmin folder, create `.vscode/mcp.json`. Paste the block below. Replace the server URL and the token, then save the file.
 
     ``` json
     {
