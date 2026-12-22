@@ -116,8 +116,10 @@ nav:
               - "Mission 9: Customize AI Agent Language": ./main/AI_Lab_Aut_Mission.Language.md
           - Conclusion: ./main/AI_Lab_Aut_Conclusion.md
   - AI for Administrators:
-      - Lab Guide:
-          - "Mission 1: Ask Control Hub about your voice flow from Visual Studio Code": ./main/AI_Lab_Aut_Mission_VSCode_MCP.md
+      - AI for Administrators:
+          - Lab Guide:
+              - "Lab overview": ./main/AI_Admin_Overview.md
+              - "Mission 1: Ask Control Hub about your voice flow from Visual Studio Code": ./main/AI_Admin_Mission1.md
   - AI Assistant:
       - Generated Summaries:
           - Lab Guide:

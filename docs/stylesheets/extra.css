@@ -33,8 +33,25 @@
     --md-accent-fg-color: #00bdeb;
 }
 
+.md-tabs {
+    height: auto;
+    overflow: visible;
+}
+
+.md-tabs__list {
+    flex-wrap: wrap;
+    height: auto;
+    white-space: normal;
+}
+
 .md-tabs__link {
     opacity: 0.58;
+}
+
+@media screen and (min-width: 76.25em) {
+    .md-sidebar--primary .md-nav--primary > .md-nav__list > .md-nav__item--nested:not(.md-nav__item--active) {
+        display: none;
+    }
 }
 
 .md-tabs__link:hover,
