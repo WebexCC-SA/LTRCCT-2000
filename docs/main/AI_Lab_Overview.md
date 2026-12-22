@@ -14,3 +14,4 @@ You are designing a Webex Autonomous AI agent for a flower store. This AI agent 
 8. The AI Agent can use AI Memory to provide a better customer experience during the interactions.
 9. Use **Observability** in AI Agent Studio to review the dashboard for AI Agent performance.
 10. Use **Bring Your Own LLM** to connect a custom AI engine through OpenRouter.
+11. Use Visual Studio Code with that same OpenRouter token, and the Webex Contact Center MCP server, to look up your voice flow in plain language.

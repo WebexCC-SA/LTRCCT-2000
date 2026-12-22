@@ -113,6 +113,7 @@ nav:
               - "Mission 6: Configure Action with MCP": ./main/AI_Lab_Aut_Mission_MCP.md
               - "Mission 7: Observability": ./main/AI_Lab_Aut_Mission_Observability.md
               - "Mission 8: Bring Your Own LLM": ./main/AI_Lab_Aut_Mission_BYOLLM.md
+              - "Mission 9: Ask Control Hub about your voice flow from Visual Studio Code": ./main/AI_Lab_Aut_Mission_VSCode_MCP.md
           - Conclusion: ./main/AI_Lab_Aut_Conclusion.md
   - AI Assistant:
       - Generated Summaries:
