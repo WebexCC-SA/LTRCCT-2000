@@ -5,10 +5,8 @@ icon: material/shield-account
 
 # AI for Administrators
 
-This is a separate lab from Autonomous AI. You will use Visual Studio Code as an administrator and ask Webex Contact Center about your own voice flow in plain language.
+The Webex team has built an MCP server for Webex Contact Center that allows you to connect your AI client to your tenant. Using natural language, you can ask the AI client to verify configurations in Control Hub, make changes, or create configurations for a fully working deployment.
 
-The model is **GPT6-Luna** through the OpenRouter API key in your credentials file. The tools come from the Webex Contact Center MCP server. The proctor has already limited that server to read-only tools.
+In this lab, you’ll learn how to turn Visual Studio Code into an AI client by adding large language model (LLM) capabilities. You’ll then connect it to the Webex Contact Center MCP server so you can interact with your tenant using natural language.
 
-## In this lab
-
-1. **Mission 1:** Connect Visual Studio Code to OpenRouter and to the Webex Contact Center MCP server, then ask for the voice flow configuration related to your number.
+For administrators, this feature simplifies day-to-day administration, reduces manual configuration work, and makes it easier to manage Webex Contact Center using AI.
