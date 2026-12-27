@@ -50,10 +50,12 @@ Your task is to create a Webex token for the Contact Center MCP server and add t
 1. Open **File Explorer**. On the Desktop, create a folder named **AIAdmin** on Desktp directory.
    ![Profiles](../graphics/Lab1_AI_Agent/22.4.png)
    
-2. In **AIAdmin**, create a folder named `.vscode`. To keep the leading dot, type **<copy>.vscode.</copy>** as the folder name and press Enter. Windows removes the last dot and leaves `.vscode`.
-
-    In that folder, create **mcp.json** and save it with this configuration. The server URL is the same for everyone in this lab. If you build this in a different data center, the URL is different. Sign in and copy the server URL from the [Contact Center MCP Server](https://developer.webex.com/mcp/docs/contact-center-mcp-server){:target="_blank"} page.
-
+2. In **AIAdmin**, create a folder named `.vscode`. To keep the leading dot, type **<copy>.vscode</copy>** as the folder name and press Enter. 
+   ![Profiles](../graphics/Lab1_AI_Agent/22.5.png)
+3. In that folder, create a file with name **mcp.json**
+   ![Profiles](../graphics/Lab1_AI_Agent/22.6.gif)
+4. Open the file and save it with this configuration. The server URL is the same for everyone in this lab. If you build this in a different data center, the URL is different. For your referance you can check this [Contact Center MCP Server](https://developer.webex.com/mcp/docs/contact-center-mcp-server){:target="_blank"} documentation page.
+    
     ``` json
     {
       "servers": {
@@ -71,8 +73,9 @@ Your task is to create a Webex token for the Contact Center MCP server and add t
       }
     }
     ```
+   ![Profiles](../graphics/Lab1_AI_Agent/22.7.gif)
 
-3. Sign in to [developer.webex.com](https://developer.webex.com/){:target="_blank"} with your admin credentials.
+5. Sign in to [developer.webex.com](https://developer.webex.com/){:target="_blank"} with your admin credentials.
 
 4. In the top right corner, click your avatar and select **Webex Agentic MCP App token**.
 
@@ -82,29 +85,13 @@ Your task is to create a Webex token for the Contact Center MCP server and add t
 
 7. Open **mcp.json** and replace **PASTE_YOUR_WEBEX_MCP_TOKEN** with the token you copied. Keep the word **Bearer** and one space before the token. Save the file.
 
-8. Chat does not read the organization ID from `mcp.json`. If it guesses, it decodes the token and Contact Center returns **403 Access denied**. The characters before `_P0A1_` in the token are not the organization ID.
+8. Open **Visual Studio Code**. Select **File > Open Folder** and choose the **AIAdmin** folder. This opens a new workspace. You should see `.vscode/mcp.json` in the Explorer, and **wxcc** under MCP servers.
 
-    In **AIAdmin**, create a folder named `.github`. Type **<copy>.github.</copy>** and press Enter. Windows removes the last dot and leaves `.github`.
+9. If **wxcc** is not listed yet, open the Command Palette with **Ctrl+Shift+P** and select **Developer: Reload Window**.
 
-    In that folder, create **copilot-instructions.md** and paste the block below. Visual Studio Code adds this file to every Chat request in the folder. The organization ID below is the shared lab tenant.
+10. Open the Command Palette and select **MCP: List Servers**. Click **wxcc**, then click **Start Server**. Trust the server if Visual Studio Code asks.
 
-    ``` markdown
-    Use the wxcc MCP server for Webex Contact Center questions.
-
-    Organization ID: e56f00d4-98d8-4b62-a165-d05a41243d98
-
-    Pass this exact value as orgId or org_id on every Contact Center tool call.
-    Do not decode the access token. The characters before _P0A1_ are not the organization ID.
-    Do not delete configuration. This tenant is shared by the whole lab.
-    ```
-
-9. Open **Visual Studio Code**. Select **File > Open Folder** and choose the **AIAdmin** folder. This opens a new workspace. You should see `.vscode/mcp.json` and `.github/copilot-instructions.md` in the Explorer, and **wxcc** under MCP servers.
-
-10. If **wxcc** is not listed yet, open the Command Palette with **Ctrl+Shift+P** and select **Developer: Reload Window**.
-
-11. Open the Command Palette and select **MCP: List Servers**. Click **wxcc**, then click **Start Server**. Trust the server if Visual Studio Code asks.
-
-12. The Output view should open. If it does not, select **View > Output**. A successful connection reports that tools were discovered, and the server is also attached in Chat.
+11. The Output view should open. If it does not, select **View > Output**. A successful connection reports that tools were discovered, and the server is also attached in Chat.
 
     If Output says **You don't have access to this MCP server yet**, stop and ask a proctor. The server is not allowed yet, or its tools are still disabled.
 
@@ -153,6 +140,13 @@ The note is the entry point **Description**. Chat can read it and update it. The
 
     The answer should name your entry point **<copy><w class="attendee"></w>\_2000_Channel</copy>**. It may also name the routing flow **<copy>AutonomousAI_Flow_2000_<w class="attendee"></w></copy>** and the queue **<copy><w class="attendee"></w>\_2000_Voice_Queue</copy>**. If it names another attendee's entry point, tell Chat to search again with your Attendee ID only.
 
+    If Chat returns **403 Access denied**, send this message, then ask the question again:
+
+    ``` text
+    Use this organization ID for orgId and org_id: e56f00d4-98d8-4b62-a165-d05a41243d98
+    Do not decode the token.
+    ```
+
     ``` text
     Add a note to ATTENDEE_ID_2000_Channel that this is the entry point for the user with ID ATTENDEE_ID.
     Change only the description. Keep every other setting on this entry point.
@@ -166,7 +160,6 @@ The note is the entry point **Description**. Chat can read it and update it. The
 ### What you completed
 
 - Connected the **Webex Contact Center MCP** server in `.vscode/mcp.json` with a token generated for that server.
-- Told Chat the shared organization ID in `.github/copilot-instructions.md`, so it does not decode one from the token.
 - Connected the Mission 8 **OpenRouter** API key and selected **GPT6-Luna**.
 - Asked Chat for its Contact Center capabilities, looked up your entry point, added a description note, and confirmed that note in Control Hub.
 
