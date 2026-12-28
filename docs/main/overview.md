@@ -62,7 +62,8 @@ In this lab, participants will: <br><br>
 **• Integrate Intelligent AI Agents:** Utilize Cisco Autonomous AI Agent to build dynamic, context-aware self-service flows that adapt to customer needs in real-time. <br><br>
 **• Seamless AI-to-Human Collaboration:** Experience smooth transitions from AI agents to human agents, ensuring continuous context and interaction summaries for effective issue resolution. <br><br>
 **• Enhance In-Interaction Insights:** Experience AI-driven call summarization and AI Memory to enhance agent productivity and service quality.<br><br>
-**• Evaluate Agent's performance:** Learn to leverage AI QM to evaluate the agent's quality of provided service based on the preconfigured template.
+**• Evaluate Agent's performance:** Learn to leverage AI QM to evaluate the agent's quality of provided service based on the preconfigured template.<br><br>
+**• Administer in plain language:** Connect Visual Studio Code to the Contact Center MCP and ask about your configuration.
 
 ## Disclaimer
 
