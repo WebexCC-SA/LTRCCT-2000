@@ -3,7 +3,7 @@
 icon: material/medal
 ---
 
-# Mission 1: Ask Control Hub about your voice flow from Visual Studio Code
+# Mission 1: Configure Visual Studio Code with WxCC MCP and LLM
 
 **<details><summary>What you will connect <span style="color: orange;"></span></summary>**
 
@@ -34,7 +34,7 @@ Work through these tasks:
 
 (<span style="color: red;"><strong>Read Only</strong></span>) As you all share one tenant for this lab, this configuration is already prebuilt. Just read through the steps below:
 
-1. (<span style="color: red;"><strong>Read Only</strong></span>) Go to [Collaboration Control Hub](https://admin.webex.com){:target="_blank"}. Open **Apps**, then **Agentic Apps**, and select the **Webex** tab. Open the Webex Contact Center MCP server. This MCP server is availabe out of the box for every tenant. 
+1. (<span style="color: red;"><strong>Read Only</strong></span>) Go to [Collaboration Control Hub](https://admin.webex.com){:target="_blank"}. Open **Apps**, then **Agentic Apps**, and select the **Webex** tab. Open the Webex Contact Center MCP server. This MCP server is available out of the box for every tenant. 
    ![Profiles](../graphics/Lab1_AI_Agent/22.1.png)
 
 2. (<span style="color: red;"><strong>Read Only</strong></span>) Select **Allowed for all users** and click **Save**.
@@ -47,28 +47,24 @@ Work through these tasks:
 
 Your task is to create a Webex token for the Contact Center MCP server and add that server in `.vscode/mcp.json`.
 
-1. Open **File Explorer**. On the Desktop, create a folder named **AIAdmin** on Desktp directory.
+1. Open **File Explorer**. On the Desktop, create a folder named **AIAdmin**.
    ![Profiles](../graphics/Lab1_AI_Agent/22.4.png)
    
 2. In **AIAdmin**, create a folder named `.vscode`. To keep the leading dot, type **<copy>.vscode</copy>** as the folder name and press Enter. 
    ![Profiles](../graphics/Lab1_AI_Agent/22.5.png)
 3. In that folder, create a file with name **mcp.json**
    ![Profiles](../graphics/Lab1_AI_Agent/22.6.gif)
-4. Open the file and save it with this configuration. The server URL is the same for everyone in this lab. If you build this in a different data center, the URL is different. For your referance you can check this [Contact Center MCP Server](https://developer.webex.com/mcp/docs/contact-center-mcp-server){:target="_blank"} documentation page.
+4. Open the file and save it with this configuration. The server URL is the same for everyone in this lab. If you build this in a different data center, the URL is different. For your reference, check the [Contact Center MCP Server](https://developer.webex.com/mcp/docs/contact-center-mcp-server){:target="_blank"} documentation page.
     
     ``` json
     {
       "servers": {
         "wxcc": {
-          "type": "stdio",
-          "command": "npx",
-          "args": [
-            "-y",
-            "mcp-remote",
-            "https://agentic-server-platform.produs1.ciscoccservice.com/mcp/webex-contactcenter",
-            "--header",
-            "Authorization: Bearer PASTE_YOUR_WEBEX_MCP_TOKEN"
-          ]
+          "type": "http",
+          "url": "https://agentic-server-platform.produs1.ciscoccservice.com/mcp/webex-contactcenter",
+          "headers": {
+            "Authorization": "Bearer PASTE_YOUR_WEBEX_MCP_TOKEN"
+          }
         }
       }
     }
@@ -77,90 +73,79 @@ Your task is to create a Webex token for the Contact Center MCP server and add t
 
 5. Sign in to [developer.webex.com](https://developer.webex.com/){:target="_blank"} with your admin credentials.
 
-4. In the top right corner, click your avatar and select **Webex Agentic MCP App token**.
-
-5. Under **Generate token**, click **Generate now**. Select the **Contact Center MCP** server. Each server needs its own token.
-
-6. Copy the token when it is shown. You cannot open it again later. Generate it during this mission. Keep it out of chat and screenshots.
-
-7. Open **mcp.json** and replace **PASTE_YOUR_WEBEX_MCP_TOKEN** with the token you copied. Keep the word **Bearer** and one space before the token. Save the file.
-
-8. Open **Visual Studio Code**. Select **File > Open Folder** and choose the **AIAdmin** folder. This opens a new workspace. You should see `.vscode/mcp.json` in the Explorer, and **wxcc** under MCP servers.
-
-9. If **wxcc** is not listed yet, open the Command Palette with **Ctrl+Shift+P** and select **Developer: Reload Window**.
-
-10. Open the Command Palette and select **MCP: List Servers**. Click **wxcc**, then click **Start Server**. Trust the server if Visual Studio Code asks.
-
-11. The Output view should open. If it does not, select **View > Output**. A successful connection reports that tools were discovered, and the server is also attached in Chat.
-
-    If Output says **You don't have access to this MCP server yet**, stop and ask a proctor. The server is not allowed yet, or its tools are still disabled.
-
+6. In the top right corner, click your avatar and select **Webex Agentic MCP App token**.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.8.png)
+7. Under **Generate token**, click **Generate now**. Provide a name as WxCC_MCP, select the **Contact Center MCP** server. Each server needs its own token. Then click **Create token**.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.9.png)
+8. Copy the token when it is shown. Don't close this window. In the next step you will paste this token into the MCP configuration file.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.10.png)
+9. Open **mcp.json** and replace **PASTE_YOUR_WEBEX_MCP_TOKEN** with the token you copied. Keep the word **Bearer** and one space before the token. Save the file.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.11.png)
+10. Open **Visual Studio Code**.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.12.png)
+11. Select **File > Open Folder**.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.13.png)
+12. Choose the **AIAdmin** folder. This opens a new workspace.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.14.png)
+13. Open the Command Palette with **Ctrl+Shift+P** and select **Developer: Reload Window**.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.15.png)
+14. Open the Command Palette with **Ctrl+Shift+P** and select **MCP: List Servers**. Click **wxcc**, then click **Start Server**. Trust the server if Visual Studio Code asks.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.16.png)
+15. In your **mcp.json** config you should see the status of the server change to **Running**. 
+   ![Profiles](../graphics/Lab1_AI_Agent/22.17.png)
+   
 ### Task 3. Connect the OpenRouter token to Visual Studio Code
 
-The MCP server is only the tool layer. OpenRouter supplies the model that chooses a tool and writes the answer. You will choose the model in Task 4. Do not send a Chat message yet.
+The MCP server is only the tool layer. OpenRouter supplies the model that chooses a tool and writes the answer.
 
 1. Open the Command Palette with **Ctrl+Shift+P** and run **Chat: Manage Language Models**.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.18.png)
+2. Select **Add Models**, then select **OpenRouter**, and press **Enter**. This adds the OpenRouter models.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.19.png)
+3. Paste the OpenRouter API key from your credentials file and press **Enter**.
+   ![Profiles](../graphics/Lab1_AI_Agent/22.20.png)
+4. You will see that all models from OpenRouter are available for you to use. In the next section we will select one to use once we start the chat. 
+   ![Profiles](../graphics/Lab1_AI_Agent/22.21.png)
+5. You can close the **Language Models** configuration. 
+   ![Profiles](../graphics/Lab1_AI_Agent/22.22.png)
 
-2. Select **Add Models**, then select **OpenRouter**. This adds the OpenRouter models.
-
-3. Paste the OpenRouter API key from your credentials file. It is the same key you entered in Mission 8, Task 3. Save or confirm the dialog.
-
-4. **OpenRouter** appears in the language-model list with its models. Leave this screen. The model you will use is selected in Chat, in the next task.
-
-### Task 4. Ask about your entry point and add a note
+### Task 4. Test the MCP server with the OpenRouter model that you configured in Visual Studio Code. 
 
 Your entry point **<copy><w class="attendee"></w>\_2000_Channel</copy>** already exists. In the prompts below, replace **ATTENDEE_ID** with your Attendee ID. For Attendee ID 177, the name is **177_2000_Channel**.
 
 The note is the entry point **Description**. Chat can read it and update it. The update must keep every other setting. This tenant is shared, so the only change is the description on your own entry point.
 
-1. Open **Chat**. In the model picker, select **<copy>GPT6-Luna</copy>** (`openai/gpt-6-luna`). Confirm **wxcc** is started.
+1. Open **Chat**.
+    ![Profiles](../graphics/Lab1_AI_Agent/22.23.png)
+2. In the model picker, select **<copy>GPT6-Luna</copy>** (`openai/gpt-6-luna`).
 
     <span style="color: red;">**IMPORTANT.**</span> Select this model. It keeps token use low for this lab, so the group does not run out of the shared OpenRouter limit while working on this mission. Do not leave another model selected.
-
-2. Send:
-
-    ``` text
-    Reply with exactly: OpenRouter is connected.
-    ```
-
-    The reply should be **OpenRouter is connected.** The wording can vary slightly. A successful reply means the OpenRouter key and **GPT6-Luna** are accepted.
-
+    ![Profiles](../graphics/Lab1_AI_Agent/22.24.png)
 3. Send the three prompts below, one at a time. Wait for each answer before you send the next. Replace **ATTENDEE_ID** in the second and third prompts.
 
     ``` text
     Describe your Contact Center capabilities.
     Organization ID: e56f00d4-98d8-4b62-a165-d05a41243d98
-    Use this organization ID for orgId and org_id. Do not decode the token.
     ```
+
+    You should receive a response about the capabilities that are available with this MCP tool and the LLM model.
+    ![Profiles](../graphics/Lab1_AI_Agent/22.25.png)
+4. Now ask the question about some Control Hub configurations. See the example below.
 
     ``` text
     What is the configuration related to ATTENDEE_ID_2000_Channel?
-    Use the same organization ID. Do not change or delete anything.
     ```
 
-    The answer should name your entry point **<copy><w class="attendee"></w>\_2000_Channel</copy>**. It may also name the routing flow **<copy>AutonomousAI_Flow_2000_<w class="attendee"></w></copy>** and the queue **<copy><w class="attendee"></w>\_2000_Voice_Queue</copy>**. If it names another attendee's entry point, tell Chat to search again with your Attendee ID only.
+    You will be prompted to allow the use of the tools. Just click allow.
+    ![Profiles](../graphics/Lab1_AI_Agent/22.26.png)
 
-    If Chat returns **403 Access denied**, send this message, then ask the question again:
-
-    ``` text
-    Use this organization ID for orgId and org_id: e56f00d4-98d8-4b62-a165-d05a41243d98
-    Do not decode the token.
-    ```
-
-    ``` text
-    Add a note to ATTENDEE_ID_2000_Channel that this is the entry point for the user with ID ATTENDEE_ID.
-    Change only the description. Keep every other setting on this entry point.
-    Do not delete anything, and do not change any other entry point.
-    ```
-
-4. When Visual Studio Code asks to run a tool, read the tool name and the entry point name first. Click **Allow in this Session** for a read, and for an update that changes only the description of **your** entry point. Click **Reject** if the tool would delete anything, create an entry point, or edit someone else's entry point.
-
-5. Check the change in Control Hub. Open [Collaboration Control Hub](https://admin.webex.com){:target="_blank"}, go to **Contact Center**, and open the entry point **<copy><w class="attendee"></w>\_2000_Channel</copy>**. The **Description** should read: **Entry point for the user with ID <w class="attendee"></w>**. If the description is still empty, ask Chat to update that same entry point again and then refresh the page.
+    You should see the results.
+    ![Profiles](../graphics/Lab1_AI_Agent/22.27.png)
 
 ### What you completed
 
 - Connected the **Webex Contact Center MCP** server in `.vscode/mcp.json` with a token generated for that server.
-- Connected the Mission 8 **OpenRouter** API key and selected **GPT6-Luna**.
-- Asked Chat for its Contact Center capabilities, looked up your entry point, added a description note, and confirmed that note in Control Hub.
+- Connected the **OpenRouter** API key to Visual Studio Code.
+- Asked Chat for its Contact Center capabilities, and looked up your entry point using the MCP server tools and the LLM model.
 
 <p style="text-align:center"><strong>Congratulations, you have officially completed this mission! 🎉🎉 </strong></p>
