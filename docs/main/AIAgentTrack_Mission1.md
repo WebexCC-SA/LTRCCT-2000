@@ -33,7 +33,7 @@ Your mission is to:
     >
     > System ID is created automatically
     >
-    > AI engine: **Webex AI Pro-US 2.0**
+    > AI engine: **Webex AI Pro 2.0**
      ![Profiles](../graphics/Lab1_AI_Agent/2.58b.png)
 
 5. In the profile, disable the AI transparency node, as we are using this AI agent for testing only. 
@@ -43,7 +43,7 @@ Your mission is to:
 
     ![Profiles](../graphics/Lab1_AI_Agent/2.16b.png)  
 
-7. Click on the **Instructions**. In the instructions, add additional specific guidelines that you would like the AI Agent to follow. Just **copy the text below and paste it to the Instructions section** (use the **copy** icon on the code block): <br>
+7. Click on the **Instructions**. In the instructions, add additional specific guidelines that you would like the AI Agent to follow. Just **copy the text below and paste it to the Instructions section** (use the **copy** icon on the code block). Then click on **Save Changies**. <br>
 
     ``` text
     You are a flower ordering assistant.
@@ -157,7 +157,7 @@ Your mission is to:
 
 9. (<span style="color: red;"><strong>Read Only</strong></span>) Here you can find the best practices on how to write the Instructions: [Prompt engineering tips when writing instructions](https://help.webex.com/en-us/article/nelkmxk/Guidelines-and-best-practices-for-automating-with-AI-agent#concept-template_96114022-037a-46be-80ce-bf8c6b0d67c0){:target="_blank"}
 
-10. Switch to **Knowledge** tab. From the drop-down list, search for **<copy>WebexOne_2000_AI_KB</copy>**. 
+10. Switch to **Knowledge** tab. From the drop-down list, search for **<copy>Cisco_Live_2000_AI_KB</copy>**. 
     ![Profiles](../graphics/Lab1_AI_Agent/2.5.png)
 
 11. (<span style="color: red;"><strong>Read Only</strong></span>) Please review the screenshots below to understand the file content that you will be using for your Knowledge base.

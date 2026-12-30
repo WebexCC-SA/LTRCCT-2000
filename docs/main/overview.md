@@ -5,7 +5,7 @@ icon: material/bullseye-arrow
 
 ## Get your login credentials
 
-On your screen, look for the file named **Webex_One_AI_Attendee_(ID)**. Open the file.<br>
+On your screen, look for the file named **LTRCCT-2000_Attendee(ID)**. Open the file.<br>
     ![Profiles](../graphics/Lab1_AI_Agent/Login5-1.png)
 
 Open the file. You should see the following information related to your ID. One of the items is the Attendee ID that you will need to enter in the next step.
@@ -40,6 +40,12 @@ You are designing a **Webex AI Agent** for a flower shop to assist customers wit
 - **Order confirmations via SMS**
 - **Transferring to a specific queue with human agents, when needed for complex inquiries**
 
+### Administrators Support
+
+- **Connect Visual Studio Code to the Webex Contact Center MCP server**
+- **Ask about entry points, dial numbers, and voice flows in plain language**
+- **Review and update Control Hub configuration from the AI client**
+
 ### Human Agent Support
 
 - **Enable the agent with call summaries**
@@ -61,6 +67,7 @@ In this lab, participants will: <br><br>
 **• Uncover Trends & Opportunities:** Analyze customer conversation data to identify key themes, trends, and automation opportunities for improved service efficiency. <br><br>
 **• Integrate Intelligent AI Agents:** Utilize Cisco Autonomous AI Agent to build dynamic, context-aware self-service flows that adapt to customer needs in real-time. <br><br>
 **• Seamless AI-to-Human Collaboration:** Experience smooth transitions from AI agents to human agents, ensuring continuous context and interaction summaries for effective issue resolution. <br><br>
+**• Enable Administrators with AI Tools:** Use AI tools that help build and support the Webex Contact Center environment. <br><br>
 **• Enhance In-Interaction Insights:** Experience AI-driven call summarization and AI Memory to enhance agent productivity and service quality.<br><br>
 **• Evaluate Agent's performance:** Learn to leverage AI QM to evaluate the agent's quality of provided service based on the preconfigured template.<br><br>
 **• Administer in plain language:** Connect Visual Studio Code to the Contact Center MCP and ask about your configuration.

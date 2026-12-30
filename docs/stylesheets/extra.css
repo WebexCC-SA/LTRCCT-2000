@@ -245,3 +245,11 @@ form#info button:hover{
 [data-md-color-scheme="slate"] .md-typeset .attendee-id-box w.attendee {
   color: #7adfff;
 }
+
+.md-typeset .slido-mission-question iframe {
+  width: 100%;
+  max-width: 100%;
+  height: 720px;
+  border: 0;
+  display: block;
+}

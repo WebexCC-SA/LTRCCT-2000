@@ -51,4 +51,12 @@ Supervisors also have access to the Real-Time Topic data. Read through how to se
 4. In this dashboard, you can see the Topic details with a diagram for visual representation.
    ![Profiles](../graphics/Lab1_AI_Agent/1.53.png)
 
+### Task 4. Mission Question
+
+Answer the question for this mission. Slido uses the Attendee ID you saved in Getting Started as your name.
+
+<div class="slido-mission-question" data-slido-src="https://app.sli.do/event/nHjE2wL3Ppev6oXEZb2EY1/embed/polls/84fb297e-29af-47f6-aede-758e987521ac">
+<iframe src="https://app.sli.do/event/nHjE2wL3Ppev6oXEZb2EY1/embed/polls/84fb297e-29af-47f6-aede-758e987521ac" frameBorder="0" allow="clipboard-write" title="Slido"></iframe>
+</div>
+
 <p style="text-align:center"><strong>Congratulations, you have officially completed this mission! 🎉🎉 </strong></p>
