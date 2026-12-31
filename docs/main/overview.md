@@ -40,12 +40,6 @@ You are designing a **Webex AI Agent** for a flower shop to assist customers wit
 - **Order confirmations via SMS**
 - **Transferring to a specific queue with human agents, when needed for complex inquiries**
 
-### Administrators Support
-
-- **Connect Visual Studio Code to the Webex Contact Center MCP server**
-- **Ask about entry points, dial numbers, and voice flows in plain language**
-- **Review and update Control Hub configuration from the AI client**
-
 ### Human Agent Support
 
 - **Enable the agent with call summaries**
@@ -57,6 +51,12 @@ You are designing a **Webex AI Agent** for a flower shop to assist customers wit
 
 - **Evaluate agent's and AI Agent's quality of service using Evaluation form**
 
+### Administrators Support
+
+- **Connect Visual Studio Code to the Webex Contact Center MCP server**
+- **Ask about entry points, dial numbers, and voice flows in plain language**
+- **Review and update Control Hub configuration from the AI client**
+
 ## Learning Objectives
 
 Welcome to **"Hands-on AI in Action with Webex Contact Center: Building Connected Intelligence from Self-Service to Agent Assistance"**
@@ -67,9 +67,9 @@ In this lab, participants will: <br><br>
 **• Uncover Trends & Opportunities:** Analyze customer conversation data to identify key themes, trends, and automation opportunities for improved service efficiency. <br><br>
 **• Integrate Intelligent AI Agents:** Utilize Cisco Autonomous AI Agent to build dynamic, context-aware self-service flows that adapt to customer needs in real-time. <br><br>
 **• Seamless AI-to-Human Collaboration:** Experience smooth transitions from AI agents to human agents, ensuring continuous context and interaction summaries for effective issue resolution. <br><br>
-**• Enable Administrators with AI Tools:** Use AI tools that help build and support the Webex Contact Center environment. <br><br>
 **• Enhance In-Interaction Insights:** Experience AI-driven call summarization and AI Memory to enhance agent productivity and service quality.<br><br>
 **• Evaluate Agent's performance:** Learn to leverage AI QM to evaluate the agent's quality of provided service based on the preconfigured template.<br><br>
+**• Enable Administrators with AI Tools:** Use AI tools that help build and support the Webex Contact Center environment. <br><br>
 **• Administer in plain language:** Connect Visual Studio Code to the Contact Center MCP and ask about your configuration.
 
 ## Disclaimer
