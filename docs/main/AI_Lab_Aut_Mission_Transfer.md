@@ -131,5 +131,13 @@ Configure the Transfer action to transfer the call to WxCC Voice with custom set
 23. Place a test call to the number that is related to your Channel **<copy><w class="attendee"></w>\_2000_Channel</copy>**. During the conversation with the AI Agent **ask to transfer you to the HR department**. The call should park in a queue. After the call is completed, go to Debug, find the call to make sure it went to the HR Queue.
     ![Profiles](../graphics/Lab1_AI_Agent/11.27.png)
 
+### Task 3. Mission Question
+
+Answer the question for this mission. Slido uses the Attendee ID you saved in Getting Started as your name.
+
+<div class="slido-mission-question" data-slido-src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/f6e2d0e5-0e97-45ee-b98b-5c03d46aceb2">
+<iframe src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/f6e2d0e5-0e97-45ee-b98b-5c03d46aceb2" frameBorder="0" allow="clipboard-write" title="Slido"></iframe>
+</div>
+
 <p style="text-align:center"><strong>Congratulations, you have officially completed this mission! 🎉🎉 </strong></p>
 

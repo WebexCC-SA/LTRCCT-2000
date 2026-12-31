@@ -75,6 +75,14 @@ For now, when the first AI agent transferred the call to the second AI agent, th
     ![Profiles](../graphics/Lab1_AI_Agent/14.17.png)
 
 
-4. Place a test call and ask to order 3 boxes of red roses. You should be redirected to the Wholesale department and the second AI agent should know the context of the conversation once it is connected. 
+4. Place a test call and ask to order 3 boxes of red roses. You should be redirected to the Wholesale department and the second AI agent should know the context of the conversation once it is connected.
+
+### Task 4. Mission Question
+
+Answer the question for this mission. Slido uses the Attendee ID you saved in Getting Started as your name.
+
+<div class="slido-mission-question" data-slido-src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/da4609d5-5ebe-4326-9286-f39274b484af">
+<iframe src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/da4609d5-5ebe-4326-9286-f39274b484af" frameBorder="0" allow="clipboard-write" title="Slido"></iframe>
+</div>
 
 <p style="text-align:center"><strong>Congratulations, you have officially completed this mission! 🎉🎉 </strong></p>

@@ -95,4 +95,13 @@ In this mission, you will use the Voice flow to execute the API call that create
 2. <span style="color: red;">**[Read Only]**</span> In the voice flow, the fulfillment branch was already preconfigured for this lab. You can review the configuration to understand it by tracing the call in the flow designer. In the flow designer, we use an **HTTP Request** node to send an HTTP request to a third-party application to create an order object. Then we send these results to the caller over SMS, and we send the order details back to the AI Agent in the **State Event**.
 
     ![Profiles](../graphics/Lab1_AI_Agent/19.33b.png)
+
+### Task 3. Mission Question
+
+Answer the question for this mission. Slido uses the Attendee ID you saved in Getting Started as your name.
+
+<div class="slido-mission-question" data-slido-src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/50df931b-45ab-4c25-abe3-2de55d4c026c">
+<iframe src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/50df931b-45ab-4c25-abe3-2de55d4c026c" frameBorder="0" allow="clipboard-write" title="Slido"></iframe>
+</div>
+
 <p style="text-align:center"><strong>Congratulations, you have officially completed this mission! 🎉🎉 </strong></p>

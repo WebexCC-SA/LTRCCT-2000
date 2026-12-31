@@ -53,7 +53,7 @@ In this mission, you will work on adding this external MCP server to Webex cloud
 6. Agentic App mode keep as **MCP**. For the Agentic App URL enter **<copy>https://y4drgmvgpb.us-east-1.awsapprunner.com/mcp</copy>**. 
 ![Profiles](../graphics/Lab1_AI_Agent/15.8.1.png)
 
-7. Name your app as **<copy><w class="attendee"></w>\_MCP_Server_21109</copy>**.
+7. Name your app as **<copy><w class="attendee"></w>\_MCP_Server_2000_London</copy>**.
 ![Profiles](../graphics/Lab1_AI_Agent/15.5.png)
 
 8. For **Agent App Description**, paste the text below (use the **copy** icon on the code block):
@@ -81,7 +81,7 @@ In this mission, you will work on adding this external MCP server to Webex cloud
 2. Open **Apps**, then click on **Agentic Apps**. 
 ![Profiles](../graphics/Lab1_AI_Agent/15.9.png)
 
-3. In Apps, find your server name that is associated with your ID **<copy><w class="attendee"></w>\_MCP_Server_21109</copy>** and open it. 
+3. In Apps, find your server name that is associated with your ID **<copy><w class="attendee"></w>\_MCP_Server_2000_London</copy>** and open it. 
 
 4. Click on **Authentication**. Configure the custom header with **Key 1**: **<copy>MCP_REQUEST_HEADERS</copy>** and the **Value** **<copy>4f9a2b7e1d8c6b3a0f92e4d5c6b8a1f7</copy>**. Then click on **Save**.
 ![Profiles](../graphics/Lab1_AI_Agent/15.11.png)
@@ -109,5 +109,13 @@ In this mission, you will work on adding this external MCP server to Webex cloud
 
 5. You can also test the MCP connections from the **Chat or Voice Preview**.
 ![Profiles](../graphics/Lab1_AI_Agent/15.16.png)
+
+### Task 4. Mission Question
+
+Answer the question for this mission. Slido uses the Attendee ID you saved in Getting Started as your name.
+
+<div class="slido-mission-question" data-slido-src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/8e8bcb9a-344f-4bfc-aae7-b35f9302a163">
+<iframe src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/8e8bcb9a-344f-4bfc-aae7-b35f9302a163" frameBorder="0" allow="clipboard-write" title="Slido"></iframe>
+</div>
 
 <p style="text-align:center"><strong>Congratulations, you have officially completed this mission! 🎉🎉 </strong></p>
