@@ -41,5 +41,12 @@ Integrate the AI Agent with the Voice Flow.
 9. Dial the support number assigned to your **<w class="attendee"></w>\_2000_Channel** to test the Autonomous AI Agent over a voice call and make sure the agent can answer questions based on the knowledge base. At this stage, the agent will not be able to complete the order because fulfillment is not configured yet. In the next mission, you will configure fulfillment to send an API call to a third-party application to create the order.
    ![Profiles](../graphics/Lab1_AI_Agent/2.84.png)
 
+### Task 2. Mission Question
+
+Answer the question for this mission. Slido uses the Attendee ID you saved in Getting Started as your name.
+
+<div class="slido-mission-question" data-slido-src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/b7ae5cce-959d-49bf-b6f7-60ddc5600ef5">
+<iframe src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/b7ae5cce-959d-49bf-b6f7-60ddc5600ef5" frameBorder="0" allow="clipboard-write" title="Slido"></iframe>
+</div>
 
 <p style="text-align:center"><strong>Congratulations, you have officially completed this mission! 🎉🎉 </strong></p>
