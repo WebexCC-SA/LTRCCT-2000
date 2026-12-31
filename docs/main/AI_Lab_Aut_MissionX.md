@@ -36,7 +36,7 @@ Integrate the AI Agent with the Voice Flow.
 8. Click on **<copy><w class="attendee"></w>\_2000_Channel</copy>**. In the **Entry Point** settings section, change the following and then **Save** the changes.<br/>
     Routing Flow: **<copy>AutonomousAI_Flow_2000_<w class="attendee"></w></copy>**<br/>
     Version Label: **Latest**<br/>
-    ![Profiles](../graphics/Lab1_AI_Agent/2.53.gif)
+    ![Profiles](../graphics/Lab1_AI_Agent/2.53.png)
 
 9. Dial the support number assigned to your **<w class="attendee"></w>\_2000_Channel** to test the Autonomous AI Agent over a voice call and make sure the agent can answer questions based on the knowledge base. At this stage, the agent will not be able to complete the order because fulfillment is not configured yet. In the next mission, you will configure fulfillment to send an API call to a third-party application to create the order.
    ![Profiles](../graphics/Lab1_AI_Agent/2.84.png)

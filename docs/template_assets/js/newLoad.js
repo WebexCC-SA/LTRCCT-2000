@@ -11,6 +11,24 @@ function loadSlido() {
         frame.setAttribute("data-slido-applied", next)
     })
 }
+function prepareSlidoScroll() {
+    Array.from(document.getElementsByClassName("slido-mission-question")).forEach(function (box) {
+        if (box.querySelector(".slido-scroll-shield")) return
+        var shield = document.createElement("button")
+        shield.type = "button"
+        shield.className = "slido-scroll-shield"
+        var label = document.createElement("span")
+        label.textContent = "Click to answer. Move the pointer off the poll to scroll."
+        shield.appendChild(label)
+        shield.addEventListener("click", function () {
+            box.classList.add("is-active")
+        })
+        box.addEventListener("mouseleave", function () {
+            box.classList.remove("is-active")
+        })
+        box.appendChild(shield)
+    })
+}
 function loadem() {
     Object.keys(sessionStorage).forEach(key => { Array.from(document.getElementsByClassName(key)).forEach((index) => { index.innerHTML = sessionStorage.getItem(key) }) });
 
@@ -21,8 +39,9 @@ function loadem() {
         })
     })
     loadSlido()
+    prepareSlidoScroll()
 } loadem()
-if (typeof document$ !== "undefined") { document$.subscribe(loadSlido) }
+if (typeof document$ !== "undefined") { document$.subscribe(function () { loadSlido(); prepareSlidoScroll() }) }
 function setValues() {
     document.querySelector("#info").querySelectorAll("input").forEach((input) => { sessionStorage.setItem(input.name, input.value) });
     event.preventDefault()

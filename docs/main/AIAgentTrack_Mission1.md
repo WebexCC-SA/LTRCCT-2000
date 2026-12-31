@@ -175,4 +175,12 @@ Your mission is to:
 
 ![Profiles](../graphics/Lab1_AI_Agent/2.60.gif)
 
+### Task 3. Mission Question
+
+Answer the question for this mission. Slido uses the Attendee ID you saved in Getting Started as your name.
+
+<div class="slido-mission-question" data-slido-src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/27497a1a-8454-41b1-8643-2aae6217ea89">
+<iframe src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/27497a1a-8454-41b1-8643-2aae6217ea89" frameBorder="0" allow="clipboard-write" title="Slido"></iframe>
+</div>
+
 <p style="text-align:center"><strong>Congratulations, you have officially completed this mission! 🎉🎉 </strong></p>

@@ -55,8 +55,8 @@ Supervisors also have access to the Real-Time Topic data. Read through how to se
 
 Answer the question for this mission. Slido uses the Attendee ID you saved in Getting Started as your name.
 
-<div class="slido-mission-question" data-slido-src="https://app.sli.do/event/nHjE2wL3Ppev6oXEZb2EY1/embed/polls/84fb297e-29af-47f6-aede-758e987521ac">
-<iframe src="https://app.sli.do/event/nHjE2wL3Ppev6oXEZb2EY1/embed/polls/84fb297e-29af-47f6-aede-758e987521ac" frameBorder="0" allow="clipboard-write" title="Slido"></iframe>
+<div class="slido-mission-question" data-slido-src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/d9972ab9-8927-4e79-9f9d-32dd9907345f">
+<iframe src="https://app.sli.do/event/oLqPcwF31B4e3a1U5H8Cbz/embed/polls/d9972ab9-8927-4e79-9f9d-32dd9907345f" frameBorder="0" allow="clipboard-write" title="Slido"></iframe>
 </div>
 
 <p style="text-align:center"><strong>Congratulations, you have officially completed this mission! 🎉🎉 </strong></p>

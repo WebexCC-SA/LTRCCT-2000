@@ -246,10 +246,56 @@ form#info button:hover{
   color: #7adfff;
 }
 
+.md-typeset .slido-mission-question {
+  position: relative;
+}
+
 .md-typeset .slido-mission-question iframe {
   width: 100%;
   max-width: 100%;
   height: 720px;
   border: 0;
   display: block;
+}
+
+.md-typeset .slido-mission-question:not(.is-active) iframe {
+  pointer-events: none;
+}
+
+.md-typeset .slido-mission-question .slido-scroll-shield {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0 1rem 1rem;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  background: transparent;
+  color: #fff;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.md-typeset .slido-mission-question .slido-scroll-shield:hover,
+.md-typeset .slido-mission-question .slido-scroll-shield:focus {
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.md-typeset .slido-mission-question .slido-scroll-shield span {
+  background: #051C2C;
+  border-radius: 999px;
+  padding: 0.45rem 0.9rem;
+  font-size: 0.85rem;
+  line-height: 1.3;
+}
+
+.md-typeset .slido-mission-question.is-active .slido-scroll-shield {
+  display: none;
 }
